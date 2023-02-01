@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro build",
+    "dev": "node init && astro dev",
+    "start": "node init && astro dev",
+    "build": "node init && astro build",
     "preview": "astro preview",
     "predeploy": "make download-schedule; if [ ! $(which doppler) ]; then echo 'Doppler required'; else astro build; fi",
     "deploy": "doppler run -- npx wrangler pages publish ./dist --project-name kubehuddle"
